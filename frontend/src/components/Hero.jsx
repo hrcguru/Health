@@ -1,0 +1,32 @@
+import React from "react";
+
+const Hero = ({ title, imageUrl }) => {
+  return (
+    <>
+      <div className="hero container">
+        <div className="banner">
+          <h1>{title}</h1>
+          <p>
+           Masai is an outcome driven career school. Our mission is to skill 
+           India’s untapped & underutilized talent, and to train them for 
+           some of the most in-demand jobs in the world. 
+           We are introducing a new model of higher education in which we, Masai, 
+           invest in our students’ future and success. 
+           As India’s fastest growing career institute, 
+           Masai has one goal: unlocking the human potential of India by making 
+           our education system outcome driven.
+
+          </p>
+        </div>
+        <div className="banner">
+          <img src={imageUrl} alt="hero" className="animated-image" />
+          <span>
+            <img src="/Vector.png" alt="vector" />
+          </span>
+        </div>
+      </div>
+    </>
+  );
+};
+
+export default Hero;

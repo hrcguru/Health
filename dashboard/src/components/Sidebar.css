@@ -1,0 +1,17 @@
+.links {
+  display: flex;
+  gap: 20px;
+  transition: transform 0.3s ease;
+  /* any other styles you have */
+}
+
+.links.animate-up-shrink {
+  transform: translateY(-30px) scale(0.7);
+  transition: transform 0.3s ease;
+}
+
+/* Optional: add cursor pointer to icons */
+.links svg {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
